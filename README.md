@@ -50,7 +50,7 @@ AI Answer + Source Citations
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/DocuMind.git
+git clone https://github.com/KunwarPrakharSingh12/DocuMind-AI-Document-Intelligence-Platform.git
 cd DocuMind
 ```
 
